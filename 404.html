@@ -25,8 +25,23 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MovieMarks","alternateName":"موی مارکس","url":"https://nimasadeqi13.github.io/MovieMarks-App/","description":"Track movies and TV episodes with MovieMarks. Build your watchlist, rate titles, create custom lists and discover your next favourite story.","applicationCategory":"EntertainmentApplication","operatingSystem":"Web","image":"https://nimasadeqi13.github.io/MovieMarks-App/icon-512.png"}</script>
     <script type="module" crossorigin src="/MovieMarks-App/assets/index-BGE4SOjI.js"></script>
     <link rel="stylesheet" crossorigin href="/MovieMarks-App/assets/index-CiDgjLc7.css">
-  <link rel="manifest" href="/MovieMarks-App/manifest.webmanifest"></head>
+  <link rel="manifest" href="/MovieMarks-App/manifest.webmanifest">    <style>
+      .mm-studio-credit { display: none; }
+      #root:has(.auth-page) + .mm-studio-credit {
+        display: flex; min-height: 64px; padding: 8px 16px;
+        align-items: center; justify-content: center; gap: 10px;
+        background: #08090b; color: #d0c9bf; border-top: 1px solid #23262b;
+        font: 500 12px/1.4 system-ui, sans-serif; text-align: center;
+      }
+      #root .auth-page { min-height: calc(100dvh - 64px); }
+      .mm-studio-credit img { display: block; border-radius: 7px; }
+    </style>
+  </head>
   <body>
     <div id="root"></div>
+    <footer class="mm-studio-credit" lang="en" dir="ltr">
+      <img src="/MovieMarks-App/dijan-studio-credit.png" width="46" height="46" alt="" />
+      <span>Created by <strong>Dijan Studio</strong></span>
+    </footer>
   </body>
 </html>
